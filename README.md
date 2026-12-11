@@ -148,7 +148,7 @@ I completed my Bachelor’s in Computer Science at **Bhopal School of Social Sci
 - Reviewed AI-generated outputs using **SQL, Excel, and Power BI**, identifying inconsistencies and driving continuous process improvements.
 - Authored annotation guidelines, SOPs, and workflow documentation, collaborating with AI operations teams to standardize quality across projects.
 
-### Graduate Research Assistant  @ Arizona State University, W. P. Carey School of Business
+### Data Analyst - Supply Chain Analytics  @ Arizona State University, W. P. Carey School of Business
 *Aug 2025 – June 2026 | Tempe, AZ  (Remote)*  
 
 - Processed **100K+ behavioral interaction events** with **Python, pandas, and NumPy**, improving preprocessing efficiency by **30%** while demonstrating strong **problem-solving and attention to detail**.  
